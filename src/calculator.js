@@ -1,6 +1,6 @@
-// Calculator Mode Configuration (Baseline: Standard Mode)
-export const CALC_MODE = "standard";
-export const DEFAULT_PRECISION = 2;
+// Calculator Mode Configuration (Scientific Mode: 6-decimal precision)
+export const CALC_MODE = "scientific";
+export const DEFAULT_PRECISION = 6;
 
 export function evaluateCommand(input) {
   const trimmed = input.trim();
