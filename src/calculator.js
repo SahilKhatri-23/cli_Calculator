@@ -1,6 +1,11 @@
-// Calculator Mode Configuration (Scientific Mode: 6-decimal precision)
-export const CALC_MODE = "scientific";
-export const DEFAULT_PRECISION = 6;
+// Unified Calculator Mode Configuration (Standard, Scientific, and Programmer)
+export const CALC_MODES = {
+  standard: { precision: 2, label: "Standard" },
+  scientific: { precision: 6, label: "Scientific" },
+  programmer: { precision: 0, label: "Programmer" },
+};
+export const CALC_MODE = "standard";
+export const DEFAULT_PRECISION = CALC_MODES[CALC_MODE].precision;
 
 export function evaluateCommand(input) {
   const trimmed = input.trim();

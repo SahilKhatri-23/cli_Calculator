@@ -1,6 +1,6 @@
 # React CLI Calculator
 
-Default Mode: Scientific Mode (6-decimal precision)
+Supported Modes: Standard (2-decimal - Default), Scientific (6-decimal), and Programmer (0-decimal integer)
 
 A terminal-style Command Line Interface (CLI) calculator built with React and JavaScript.
 
